@@ -5,20 +5,33 @@
 <style>
 body{
 background-color:#AAAAFF;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
 }
 .wrapp{
 display: block;
 margin:0 auto;
 }
-
+form{
+    border: 1px solid blank;
+    padding :25px;
+    width:300px;
+}
 </style>
 </head>
 <body>
-<h1 align="center">LOGIN PAGE</h1>
-<h3 align="center">Name:</h3>
-<h3 align="center">Phone:</h3>
-<h3 align="center">Email:</h3>
+    <form>
+<h1 >LOGIN PAGE</h1><br/><br/>
+<label>Enter name:</label>
+<input type="text" placeholder="enter your name"><br/><br/><br/>
+<label>Enter phone no:</label>
+<input type="text" placeholder="enter your phone no"><br/><br/><br/>
+<label>Enter email:</label>
+<input type="text" placeholder="enter your email"><br/><br/><br/>
+</form>
 <a href="./web1.html"><button class="wrapp">LOG IN</button></a>
-
 </body>
 </html>
