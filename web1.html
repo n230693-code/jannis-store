@@ -2,6 +2,7 @@
 <html>
 <head>
 <title>website1</title>
+<link rel="style" href="css/cart.css">
 <style>
 body{
 background-color:#AAAAFF;
@@ -35,9 +36,43 @@ margin:0 auto;
     color:rgb(0, 79, 205);
     font-family:Dancing Script;
 }
+.ho{
+   align-items: center;
+    display:flex;
+    justify-content: center; 
+    margin:20px auto;
+}
+.video{
+    align-items: center;
+    display:flex;
+    justify-content: center; 
+    margin:20px auto;
+}
+.ext{
+    color:rgb(0, 79, 205);
+    font-family:Dancing Script;
+    align-items: center;
+    display:flex;
+    justify-content: center; 
+    margin:20px auto;
+
+}
+.wrapp{
+display: block;
+margin:0 auto;
+align-items: center;
+    display:flex;
+    justify-content: center; 
+}
 </style>
 </head>
 <body>
+<img class="ho" src="image/Screenshot from 2026-12-16 11-58-56.png" height="100" width="100">
+<div class="cart">
+    <span>🛒</span>
+    <span id="count">0</span>
+</div>
+<script src="js/tata.js"></script>
 <h1 class="hea">WELCOME TO JANNI'S STORE</h1>
 <h1 class="haa" >Collection:</h1>
 <div class="mage">
@@ -52,6 +87,17 @@ margin:0 auto;
 <h2>Hair Pins</h2>
 <h2>Nose Pin</h2>
 </div>
-<a href="index.html"><button class="wrapp">Logout</button></a>
+<audio controls class="video"><source src="audio/jannis_store_background_music.mp3" type="audio/mpeg"></audio><br><br>
+<h2 class="ext" align="center">DEMO VIDEO:</h2>
+<video controls class="video" height="500" width="1500" poster="image/IMG_20261005_000527.jpg"><source src="videos/jannis_store_products_prices.mp4" type="video/mp4"></video>
+<h2 class="ext">Youtube video:</h2>
+    <iframe class="ho" src="https://www.youtube.com/embed/5HK4UH3Lxx0" height="500" width="1500" title="janni's store" allowfullscreen></iframe><br><br>
+    <h2 class="ext">LOCATION:</h2>
+    <iframe class="ho" src="https://maps.google.com/maps?q=IIIT+Nuzvid+Campus,+Nuzividu,+Andhra+Pradesh+521202&t=&z=15&ie=UTF8&iwloc=&output=embed" height="500" width="1500"></iframe>
+    <script>
+    function logout(){
+        alert("You are logout this page!");
+    } </script>
+    <a href="index.html" class="wrapp"><button onclick="logout()">LOGOUT</button></a>
 </body>
 </html>

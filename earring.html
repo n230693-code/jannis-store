@@ -9,10 +9,23 @@ background-color:#AAAAFF;
         </style>
     </head>
     <body>
+     <a href="web1.html"><i class="fa-solid"></i>Previous</a>   
     <img src="image/IMG_20261005_001325.jpg" height="250" width="250">
     <h2>simple earrings</h2>
     <h2>Price:100</h2>
     <button>ADD TO CART</button><br/><br/><br/>
-    <a href="web1.html"><button>Previous</button></a>
+    <a href="web1.html"><button onclick="backk()">Previous</button></a>
+    <script>
+        function backk(){
+            let answer=confirm("you want go back?")
+            if (answer){
+                aleret("yes we go to back")
+            }
+            else{
+                alert("we are in this page")
+            }
+
+        }
+    </script>
     </body>
     </html>
